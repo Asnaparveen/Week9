@@ -15,6 +15,6 @@ int main() {
     int n;
     printf("Enter number of terms: ");
     scanf("%d", &n);
-    fibonacci(n);  // calling the function
+    fibonacci(n);  
     return 0;
 }
